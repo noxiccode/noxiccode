@@ -6,7 +6,7 @@ Independent development, with a focus on web interfaces, automation and AI-assis
 
 | Project | Description |
 | --- | --- |
-| **[FLOW](https://github.com/sadawfafs/flow)** | Minimal task manager with local storage, responsive design and micro-interactions. [Live demo](https://lambent-monstera-6f7832.netlify.app/) |
+| **[FLOW](https://github.com/noxiccode/flow)** | Minimal task manager with local storage, responsive design and micro-interactions. [Live demo](https://lambent-monstera-6f7832.netlify.app/) |
 | **TermiMotion** | Experimental tool for turning video into ASCII and terminal-style animation. |
 
 ## What I work with
